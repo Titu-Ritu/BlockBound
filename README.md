@@ -4,6 +4,10 @@ A cooperative 2.5D platformer built in Roblox Studio with Luau (about 14,500 lin
 
 Players work through ten handcrafted levels. Each level is a compact block room with multiple routes, hidden secrets and gems to collect before the exit unlocks. The final level is a tall catwalk tower. Anyone who enters the same level shares its gems, checkpoints and exit, so co-op happens naturally. Between levels, players spend coins in a gacha-style machine that unlocks collectible character heads.
 
+[![Watch the BlockBound gameplay video](https://img.youtube.com/vi/Sp3KS24z7YI/maxresdefault.jpg)](https://www.youtube.com/watch?v=Sp3KS24z7YI)
+
+*Click the image to watch the gameplay video on YouTube.*
+
 ## Features
 
 - **Precision platformer controls:** double jump, wall jump and wall slide, coyote time, jump buffering, variable jump height, ice, bounce pads, one-way platforms, teleporters, and carrying or throwing other players
